@@ -1,6 +1,6 @@
 {
     "name": "@step-security/setup-jfrog-cli",
-    "version": "5.3.5",
+    "version": "5.3.7",
     "private": true,
     "description": "Setup JFrog CLI in GitHub Actions",
     "main": "dist/index.js",
@@ -40,7 +40,7 @@
         "@actions/http-client": "^3.0.0",
         "@actions/tool-cache": "^3.0.0",
         "@octokit/core": "^5.2.0",
-        "axios": "^1.20.0",
+        "axios": "^1.23.0",
         "js-yaml": "^4.1.0",
         "semver": "~7.6.3"
     },
